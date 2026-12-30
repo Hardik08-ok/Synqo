@@ -1,0 +1,21 @@
+# Allow-list: everything is ignored unless named here.
+# work/signing holds the private app signing key and must never be committed.
+/*
+!/.gitignore
+!/README.md
+!/work/
+/work/*
+!/work/native/
+!/work/package.json
+!/work/package-lock.json
+!/work/latency/
+/work/latency/*
+!/work/latency/BurstCheck.cs
+!/work/latency/LayoutCheck.cjs
+!/work/latency/MotionCheck.ps1
+!/work/latency/PadChecks.java
+!/work/latency/PairCheck.cs
+!/work/latency/ProfileCheck.cjs
+!/work/latency/RetryCheck.cs
+!/work/latency/SlotCheck.cs
+!/work/latency/SocketCheck.cs

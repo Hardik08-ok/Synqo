@@ -12,3 +12,9 @@ Use your Android phone as a gamepad for Windows over USB or Wi-Fi. Synqo support
 ## Requirements
 
 Windows needs the virtual gamepad driver for Xbox controller emulation. USB mode requires Android USB debugging. Wi-Fi mode requires both devices on the same network.
+
+## Source code
+
+- [Full guide: controls, layouts, limits and build steps](work/native/README.md)
+- `work/native`: Android app, Windows Hub and build scripts
+- `work/latency`: checks for input, pairing and layouts

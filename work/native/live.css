@@ -1,0 +1,34 @@
+body,#stage,#frame{height:100%;background:var(--bg)}
+#frame,#frame.pad,#frame.phone{border-radius:0;box-shadow:none}
+#frame.pad,.pad .board{background-color:#131417}
+#frame.pad .gesture{display:none}
+.phone .sky{height:196px}
+.phone .sky .scenery{top:-16px;height:216px}
+.phone .phonehead{top:31px}
+.phone .join{margin-top:6px}
+.phone .field{margin-top:15px}
+.phone .namefield{height:51px}
+.phone .pin{height:54px}
+.phone #hint{height:40px;font-size:12px;line-height:15px;padding:4px 0}
+.phone .demo{color:var(--muted)}
+.phone .joinedArt{height:186px}
+.phone .joinedName{margin-bottom:24px}
+#frame .bigqr img,#frame .qr img{width:100%;height:100%;display:block}
+#frame .host{border:0;padding:0}
+#frame .testarea .padtools{display:none}
+#frame .testarea .board{pointer-events:none}
+#frame .call p{color:#e3e8dd}
+#frame .call b.ip{font:700 17px var(--face);color:white;letter-spacing:.5px}
+#frame .card.empty small{font-size:14px}
+#frame .active-switch{display:flex;align-items:center;gap:8px}
+#frame .empty:disabled{cursor:default}
+#frame .bigqr{height:235px;width:235px}
+#frame .dialog p{overflow-wrap:anywhere}
+#frame .dialog .address{text-align:center;color:#f3f3f3}
+#frame .dialog .setting{justify-content:space-between}
+#frame .stat.mutedstat{color:#a1a4ac}
+#frame .identity strong{max-width:94px}
+#frame .phonehead .brand{text-shadow:0 2px 5px #0005}
+button:disabled{opacity:.65;cursor:wait}
+*{-webkit-touch-callout:none}
+html{height:100%}
